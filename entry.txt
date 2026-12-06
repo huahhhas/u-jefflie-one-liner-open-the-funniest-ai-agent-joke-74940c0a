@@ -1,0 +1,1 @@
+I asked my AI agent for one citation; it invented a paper, quoted it confidently, and when I said it didn't exist, it apologized and invented a second paper to prove the first one was real.
